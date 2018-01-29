@@ -44,7 +44,7 @@ You will need:
     * If using dogecoind, look up the transaction hash you obtained in the previous step on [dogechain.info](http://dogechain.info).
     
 7.  Get the Dogecoin address that sent the DOGE.
-      1. The address that sent the DOGE corresponds to the first input address in the transaction. For instance, in [this transaction](https://dogechain.info/tx/a69923c403319b61e1ad0232087d63ca50a12745fcbdc76a459e5586f5a952a2) the first input address is `DQdN145ebvu3v8uXC7XvGYtmYRdGQERnkL` (in the **Inputs** section at the bottom). The first output should be a [P2PKH](https://bitcoin.org/en/glossary/p2pkh-address) (peer-to-peer key hash), which is the most common output in Dogecoin. A Dogecoin mainnet P2PKH address should start with a D.
+      1. The address that sent the DOGE corresponds to the first input address in the transaction. For instance, in [this transaction](https://dogechain.info/tx/a69923c403319b61e1ad0232087d63ca50a12745fcbdc76a459e5586f5a952a2) the first input address is `DQdN145ebvu3v8uXC7XvGYtmYRdGQERnkL` (in the **Inputs** section at the bottom). The first output should be a [P2PKH](https://bitcoin.org/en/glossary/p2pkh-address) (pay to public key hash), which is the most common output in Dogecoin. A Dogecoin mainnet P2PKH address should start with a D.
       2. Copy the input address.
 
 7.  Get the private key of the address that sent the DOGE.
