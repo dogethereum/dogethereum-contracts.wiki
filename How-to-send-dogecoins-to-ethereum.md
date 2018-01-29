@@ -2,6 +2,8 @@
 
 This document allows you to convert Dogecoins to ERC20-compliant Doge tokens on the Ethereum blockchain. This is one part of a process popularly known as the 2-way peg; the other part consists of converting Doge tokens from the Ethereum blockchain to actual Dogecoins.
 
+For this tutorial we will use Dogecoin mainnet and Ethereum ropsten.
+
 # Requirements
 
 You will need:
@@ -10,12 +12,9 @@ You will need:
 
 # Sending money from Dogecoin to Ethereum
 
-1.  Start `dogecoin-qt` or `dogecoind` on Dogecoin mainnet with the following commands:
-  - Dogecoin-qt:
-    ```
-    <path_to_dogecoin-qt>/dogecoin-qt -server -rpcuser=<yourUser> -rpcpassword=<yourPassword>
-    ```
-  - Dogecoind:
+1.  Start `dogecoin-qt` by double clicking on the Dogecoin icon. 
+
+    If you prefer to use `dogecoind` use the following command:
     ```
     <path_to_dogecoind>/dogecoind -server -rpcuser=<yourUser> -rpcpassword=<yourPassword>
     ```
