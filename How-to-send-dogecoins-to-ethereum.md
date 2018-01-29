@@ -7,8 +7,6 @@ This document allows you to convert Dogecoins to ERC20-compliant Doge tokens on 
 You will need:
 
 * [dogecoin-qt](http://www.dogecoin.com) installed
-* RPC access to a Dogecoin node
-* [web3](https://github.com/ethereum/wiki/wiki/JavaScript-API) to interact with the Ethereum node
 
 # Sending money from Dogecoin to Ethereum
 
