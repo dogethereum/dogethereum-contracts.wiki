@@ -47,7 +47,7 @@ You will need:
       2. In case the Dogecoin transaction has several inputs, we consider "the address that sent the DOGE" the first input address in the transaction. For instance, in [this transaction](https://dogechain.info/tx/a69923c403319b61e1ad0232087d63ca50a12745fcbdc76a459e5586f5a952a2) the first input address is `DQdN145ebvu3v8uXC7XvGYtmYRdGQERnkL` (in the **Inputs** section at the bottom). The first input should spend a [P2PKH](https://bitcoin.org/en/glossary/p2pkh-address) (pay to public key hash), which is the most common output in Dogecoin. A Dogecoin mainnet P2PKH address should start with a D.
       3. Copy the input address.
 
-7.  Get the private key of the address that sent the DOGE.
+8.  Get the private key of the address that sent the DOGE.
     * If using dogecoin-qt:
       1. Click the **Help** menu tab and go to **Debug window**.
       2. Go to the **Console** tab on the debug window and type the following commands:
@@ -65,8 +65,6 @@ You will need:
     
       Once again, type the wallet unencryption command from step 4 if you get an error message telling you that your wallet is encrypted.
 
-8. Convert the private key to Ethereum format with [https://utils.rsk.co](https://utils.rsk.co/). Use the **From BTC to RSK key** utility. Don't worry about the fact that it says BTC instead of DOGE and RSK instead of Ethereum - the formats happen to be exactly the same between Bitcoin and Dogecoin and between RSK and Ethereum. This will give you both the Ethereum private key and the public address, which you will need for the next step.
+9. Convert the private key to Ethereum format with [https://utils.rsk.co](https://utils.rsk.co/). Use the **From BTC to RSK key** utility. Don't worry about the fact that it says BTC instead of DOGE and RSK instead of Ethereum - the formats happen to be exactly the same between Bitcoin and Dogecoin and between RSK and Ethereum. This will give you both the Ethereum private key and the public address, which you will need for the next step.
 
-9. Go to [this page on the Etherscan token explorer](https://ropsten.etherscan.io/token/0x........#balances) and make sure the public Ethereum address you obtained in the previous step shows up at the bottom (**Token Holders** section). The **Quantity** value corresponding to this address should be the amount of DOGE you sent in the transaction, assuming you had not previously sent any DOGE to the lock address.
-
-10. **Optional:** add the private key to your Ethereum node. Use the private key you got in the previous step. 
+10. Go to [this page on the Etherscan token explorer](https://ropsten.etherscan.io/token/0x........#balances) and make sure the public Ethereum address you obtained in the previous step shows up at the bottom (**Token Holders** section). The **Quantity** value corresponding to this address should be the amount of DOGE you sent in the transaction, assuming you had not previously sent any DOGE to the lock address.
