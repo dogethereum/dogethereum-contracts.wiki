@@ -24,11 +24,11 @@ You will need:
 3.  Make sure you have some DOGE to spend.
 
 4.  Send a transaction from dogecoin-qt/dogecoind to the Doge lock address.
-    * Doge lock address: `D.....`
+    * Doge lock address: `D596YFweJQuHY1BbjazZYmAbt8jJj4CD3E`
     * Minimum amount: 0.01 DOGE (transaction fee not included)
     * If using dogecoind, type the following command into a terminal:
     
-    `curl --user <yourUser>:<yourPassword>  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoaddress", "params": ["D.....", <valueToSend> ] }' -H 'content-type: text/plain;' http://localhost:22555`
+    `curl --user <yourUser>:<yourPassword>  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoaddress", "params": ["D596YFweJQuHY1BbjazZYmAbt8jJj4CD3E", <valueToSend> ] }' -H 'content-type: text/plain;' http://localhost:22555`
     
     You might get an error message telling you that the wallet must be unencrypred first. If that is the case, type the following command into a terminal and then execute the previous command again:
     
@@ -39,7 +39,7 @@ You will need:
     * If using dogecoind, you will have obtained this value in the response to the previous command. It is in the `"result"` field. Copy this value into your clipboard.
 
 6.  Go to the transaction's page on a Dogecoin block explorer.
-    * If using dogecoin-qt, go to the **Transactions** pane and right click on the transaction you just sent to `D....`. The last two menu options are Dogecoin block explorers, namely **dogechain.info** and **chain.so** (dogechain.info is recommended).
+    * If using dogecoin-qt, go to the **Transactions** pane and right click on the transaction you just sent to `D596YFweJQuHY1BbjazZYmAbt8jJj4CD3E`. The last two menu options are Dogecoin block explorers, namely **dogechain.info** and **chain.so** (dogechain.info is recommended).
     * If using dogecoind, look up the transaction hash you obtained in the previous step on [dogechain.info](http://dogechain.info).
     
 7.  Get the Dogecoin address that "sent" the DOGE.
@@ -67,4 +67,4 @@ You will need:
 
 9. Convert the private key to Ethereum format with [https://utils.rsk.co](https://utils.rsk.co/). Use the **From BTC to RSK key** utility. Don't worry about the fact that it says BTC instead of DOGE and RSK instead of Ethereum - the formats happen to be exactly the same between Bitcoin and Dogecoin and between RSK and Ethereum. This will give you both the Ethereum private key and the public address, which you will need for the next step.
 
-10. Go to [this page on the Etherscan token explorer](https://ropsten.etherscan.io/token/0x........#balances) and make sure the public Ethereum address you obtained in the previous step shows up at the bottom (**Token Holders** section). The **Quantity** value corresponding to this address should be the amount of DOGE you sent in the transaction, assuming you had not previously sent any DOGE to the lock address.
+10. Go to [this page on the Etherscan token explorer](https://ropsten.etherscan.io/token/0x0973779ff4bdf749ff1ce9c996225bef34b90e74#balances) and make sure the public Ethereum address you obtained in the previous step shows up at the bottom (**Token Holders** section). The **Quantity** value corresponding to this address should be the amount of DOGE you sent in the transaction, assuming you had not previously sent any DOGE to the lock address.
