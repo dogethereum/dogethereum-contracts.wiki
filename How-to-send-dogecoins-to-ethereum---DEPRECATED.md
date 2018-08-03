@@ -1,3 +1,5 @@
+# This tutorial is deprecated, a new one will be published shortly.
+
 # Summary
 
 This document allows you to convert Dogecoins to ERC20-compliant Doge tokens on the Ethereum blockchain. This is one part of a process popularly known as the 2-way peg; the other part consists of converting Doge tokens from the Ethereum blockchain to actual Dogecoins.
